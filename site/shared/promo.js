@@ -30,8 +30,8 @@
   'use strict';
 
   var TT_PROMO_DEFAULTS = {
-    // ⚠️ Replace with the live Trip Timings website address before launch.
-    siteUrl: 'https://triptimings.com',
+    // Live Trip Timings website (confirmed by Emad, 2026-12-06).
+    siteUrl: 'https://trip-in-time.com',
     brand: { ar: 'تريب تايمنجز', en: 'Trip Timings' },
     utmSource: 'games-hub',
     utmMedium: 'game',

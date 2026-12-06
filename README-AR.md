@@ -48,13 +48,13 @@ docker compose up -d --build
 3. **Base Directory**: `/` و **Dockerfile Location**: `/Dockerfile`.
 4. **Ports Exposes**: `8080`.
 5. **Health Check Path**: `/healthz`.
-6. حط الدومين (مثلاً `games.triptimings.com`) واضغط **Deploy**. Coolify بيعمل شهادة SSL لوحده.
+6. حط الدومين (مثلاً `games.trip-in-time.com`) واضغط **Deploy**. Coolify بيعمل شهادة SSL لوحده.
 
 ## قبل الإطلاق (مهم)
 
 | البند | فين | ليه |
 |---|---|---|
-| رابط موقع تريب تايمنجز | `site/shared/promo.js` ← `siteUrl` | حاليًا `https://triptimings.com` كقيمة مؤقتة |
+| رابط موقع تريب تايمنجز | `site/shared/promo.js` ← `siteUrl` | ✅ اتظبط على `https://trip-in-time.com` |
 | روابط العروض | نفس الملف ← `offers[].path` | كل عرض بيفتح الصفحة الرئيسية حاليًا، حط رابط صفحة الرحلة |
 | أكواد الخصم `TTGAME5` و `TTGAME10` | `site/games/spin-wheel/game.js` | لازم تتعمل في نظام الحجز بحد استخدام وتاريخ انتهاء، أو خلي `w: 0` لإيقافها |
 | Google Analytics / Tag Manager | `nginx.conf` ← `$csp` | الـ CSP بيمنع أي سكربت خارجي، ضيف دومين التحليلات لو هتستخدمه |

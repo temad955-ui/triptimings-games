@@ -4,7 +4,7 @@
 #   1. Settings → General → Danger Zone → Change visibility → Public
 #      (GitHub Pages is free only for public repositories).
 #   2. Settings → Pages → Build and deployment → Source: "GitHub Actions".
-#   3. Optional custom domain: Settings → Pages → Custom domain (e.g. games.triptimings.com)
+#   3. Optional custom domain: Settings → Pages → Custom domain (e.g. games.trip-in-time.com)
 #      and a DNS CNAME record games → temad955-ui.github.io
 #
 # The same site also runs in Docker/Coolify (see DEPLOY-AR.md); paths are
